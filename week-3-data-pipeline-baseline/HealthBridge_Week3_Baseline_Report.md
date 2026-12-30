@@ -52,3 +52,19 @@ Each record has a unique patient ID. Patient ID was excluded from model training
 - Target column: disease.
 
 The dataset contains patient information and symptom-based features for predicting 30 disease categories.
+
+## 9. Random Forest Model Results
+
+- Algorithm: Random Forest Classifier
+- Number of trees: 100
+- Training records: 2,880
+- Testing records: 720
+- Disease categories: 30
+- Accuracy: 96.94%
+- Macro Precision: 0.97
+- Macro Recall: 0.97
+- Macro F1-score: 0.97
+
+The Random Forest model achieved higher initial test accuracy than the Decision Tree baseline.
+
+Further validation is required before drawing conclusions about real-world performance.
