@@ -68,3 +68,49 @@ The dataset contains patient information and symptom-based features for predicti
 The Random Forest model achieved higher initial test accuracy than the Decision Tree baseline.
 
 Further validation is required before drawing conclusions about real-world performance.
+
+## 6. SHAP Model Explainability
+
+SHAP (SHapley Additive exPlanations) was used to understand
+the feature contributions behind the Random Forest prediction.
+
+- Predicted disease for the selected test sample: Anaemia
+- Top 10 contributing features were identified.
+- SHAP feature importance values were calculated.
+- A bar chart was generated to visualize feature importance.
+
+### SHAP Visualization
+
+![SHAP Feature Importance](../healthbridge-disease-prediction/models/shap_feature_importance.png)
+
+Note: This explanation describes the model's prediction
+and is not medical evidence or a clinical diagnosis.
+
+## 7. Pass/Fail Checklist – Covers 25+ Diseases
+
+| No. | Validation Check                 | Expected Result                                   | Status             |
+| --- | -------------------------------- | ------------------------------------------------- | ------------------ |
+| 1   | Load the reference dataset       | Dataset loads successfully                        | PASS               |
+| 2   | Count disease categories         | At least 25 diseases                              | PASS – 30 diseases |
+| 3   | Check missing values             | No missing values                                 | PASS               |
+| 4   | Check duplicate records          | No duplicate rows                                 | PASS               |
+| 5   | Verify symptom features          | Symptom columns are available                     | PASS               |
+| 6   | Train baseline model             | Model trains successfully                         | PASS               |
+| 7   | Evaluate model                   | Accuracy, precision, recall and F1-score recorded | PASS               |
+| 8   | Predict disease categories       | Model generates predictions                       | PASS               |
+| 9   | Generate SHAP explanation        | Feature contributions generated                   | PASS               |
+| 10  | Display predictions in Streamlit | Predictions displayed in the UI                   | PENDING            |
+
+### Data and Inputs Required
+
+- Reference dataset: p105_symptom_disease.csv
+- Patient symptom inputs
+- Disease labels
+- Preprocessed feature data
+- Trained machine learning model
+- SHAP explanation output
+- Streamlit user interface
+
+### Conclusion
+
+The current dataset contains 30 disease categories, meeting the requirement of covering at least 25 diseases. Dataset validation, preprocessing, baseline model evaluation and SHAP explainability have been implemented. Streamlit integration remains pending.
