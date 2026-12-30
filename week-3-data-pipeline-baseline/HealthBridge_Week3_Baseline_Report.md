@@ -114,3 +114,25 @@ and is not medical evidence or a clinical diagnosis.
 ### Conclusion
 
 The current dataset contains 30 disease categories, meeting the requirement of covering at least 25 diseases. Dataset validation, preprocessing, baseline model evaluation and SHAP explainability have been implemented. Streamlit integration remains pending.
+
+## 8. Streamlit Application Integration
+
+A Streamlit-based user interface was developed for the HealthBridge disease prediction prototype.
+
+The application allows users to:
+
+- Enter age and sex.
+- Select symptoms.
+- Generate a predicted disease category.
+- View SHAP-based feature contribution explanations.
+
+### Testing Result
+
+- Streamlit application launched successfully.
+- User input was accepted successfully.
+- Disease prediction was generated.
+- SHAP explanation and feature contribution chart were displayed.
+
+Status: PASSED
+
+Note: This application is an educational prototype and not a medical diagnostic system.
